@@ -1,0 +1,2 @@
+0 0 * * mon find /var/ossec/logs/alerts/ -type f -mtime +90 -exec rm -f {} \;
+0 0 * * mon find /var/ossec/logs/archives/ -type f -mtime +90 -exec rm -f {} \;
